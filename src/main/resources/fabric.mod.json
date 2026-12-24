@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cubism_map",
+  "version": "${version}",
+  "name": "Cubism Planet Map",
+  "description": "3D interactive cube planet map and top-down 2D face map designed for the Cubism mod.",
+  "authors": ["Trystan"],
+  "license": "MIT",
+  "environment": "client",
+  "accessWidener": "cubism_map.accesswidener",
+  "entrypoints": {
+    "client": [
+      "com.trystan.cubismmap.CubismMapClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cubism": "*"
+  }
+}
